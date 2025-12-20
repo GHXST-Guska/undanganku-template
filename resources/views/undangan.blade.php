@@ -264,6 +264,11 @@
                 </div>
 
                 <p class="mb-8 text-sm md:text-base px-4">
+                    Dresscode:<br>
+                    <strong>Putih</strong>
+                </p>
+
+                <p class="mb-8 text-sm md:text-base px-4">
                     Bertempat di:<br>
                     <strong>{{ $invitation->lokasi_nama }}</strong>
                 </p>
