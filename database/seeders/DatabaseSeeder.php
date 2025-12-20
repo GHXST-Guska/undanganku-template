@@ -9,37 +9,37 @@ class DatabaseSeeder extends Seeder
     public function run()
     {
         \App\Models\Invitation::create([
-            'slug' => 'Wedding-of-Guska-Ari',
-            'judul_undangan' => 'The Wedding of',
+            'slug' => 'Engagement-Andika-Savita',
+            'judul_undangan' => 'Undangan "Engagement"',
             
             // Pria
-            'pria_nama' => 'Gusti Putu Bagus Eka Prastanto',
-            'pria_panggilan' => 'Guska',
-            'pria_ortu' => 'Putra pertama dari Bpk. I Gusti Made & Ibu Ni Ketut',
-            'pria_foto' => 'guska.jpg', 
+            'pria_nama' => 'I Putu Andika Satyana Putra',
+            'pria_panggilan' => 'Andika',
+            'pria_ortu' => 'Putra dari pasangan I Nyoman Nelson & Ni Made Utaminingsih G.',
+            'pria_foto' => 'andika.jpg', 
             
             // Wanita
-            'wanita_nama' => 'Putu Ari Krisnayani',
-            'wanita_panggilan' => 'Ari',
-            'wanita_ortu' => 'Putri pertama dari Bpk. I Wayan & Ibu Ni Nyoman',
-            'wanita_foto' => 'ari.jpg',
+            'wanita_nama' => 'Putu Savita Maharani',
+            'wanita_panggilan' => 'Savita',
+            'wanita_ortu' => 'Putri dari pasangan Kadek Beni Widiarta & Ni Luh Sri Wadi',
+            'wanita_foto' => 'savita.jpg',
             
             // Acara
-            'tanggal_acara' => '2025-12-24',
-            'jam_acara' => '13:00:00',
-            'lokasi_nama' => 'Jl. A. Yani V No. 2, Abiantuwung, Kediri, Tabanan',
-            'lokasi_gmaps' => 'https://maps.app.goo.gl/bDTkw2pUw8z6Nss76',
+            'tanggal_acara' => '2025-12-31',
+            'jam_acara' => '17:00:00',
+            'lokasi_nama' => 'Lovina Beach Club',
+            'lokasi_gmaps' => 'https://maps.app.goo.gl/WsegxWECpAxVs3Gv5',
             
             // Aset & Quote
-            'salam_pembuka' => 'Atas Asung Kertha Wara Nugraha Ida Sang Hyang Widhi Wasa...',
+            'salam_pembuka' => '',
             'quote' => '"Grbhnāmi te saubhagatvāya hastam..." (Rgveda X.85.36)',
             'music_file' => 'music.mp3',
-            'sampul_foto' => 'wedding-bg.jpg',
+            'sampul_foto' => 'image-main.jpg',
             
             // Bank
-            'nama_bank' => 'BCA',
-            'no_rekening' => '7700527641',
-            'atas_nama_rekening' => 'Putu Ari Krisnayani'
+            'nama_bank' => '',
+            'no_rekening' => '',
+            'atas_nama_rekening' => ''
         ]);
     }
 }

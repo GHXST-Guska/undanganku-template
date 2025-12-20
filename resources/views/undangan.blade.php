@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Wedding of {{ $invitation->pria_panggilan }} & {{ $invitation->wanita_panggilan }}</title>
+    <title>Undangan "Engagement" {{ $invitation->pria_panggilan }} & {{ $invitation->wanita_panggilan }}</title>
     
     <script src="https://cdn.tailwindcss.com"></script>
     
@@ -150,7 +150,7 @@
 
     <div id="opening-cover" class="fixed inset-0 z-50 flex flex-col justify-center items-center text-white text-center transition-transform duration-1000">
         <div class="mb-2 animate-pulse" data-aos="fade-down">
-            <h3 class="text-xl font-bali tracking-widest text-gold-shadow">The Wedding of</h3>
+            <h3 class="text-xl font-bali tracking-widest text-gold-shadow">Undangan "Engagement"</h3>
         </div>
         
         <h1 class="text-6xl font-script text-[#D4AF37] mb-4 drop-shadow-xl">
@@ -187,7 +187,7 @@
                 <img src="{{ asset('assets/omkara.png') }}" class="mx-auto mb-6 w-20 drop-shadow-md" alt="Om Kara"/>
                 <p class="font-bali text-[#D4AF37] text-2xl font-bold mb-4">Om Swastyastu</p>
                 <p class="italic text-gray-600 mb-6 leading-relaxed">
-                    {{ $invitation->salam_pembuka ?? '"Atas Asung Kertha Wara Nugraha Ida Sang Hyang Widhi Wasa, kami bermaksud menyelenggarakan upacara Manusa Yadnya (Pawiwahan) putra-putri kami:"' }}
+                    {{ $invitation->salam_pembuka }}
                 </p>
                 
                 <div class="text-xs text-gray-500 max-w-lg mx-auto border-l-2 border-[#D4AF37] pl-4 italic text-left">
@@ -248,7 +248,7 @@
                 <img src="{{ asset('assets/flower-gold.png') }}" class="corner-flower flower-tl">
                 <img src="{{ asset('assets/flower-gold.png') }}" class="corner-flower flower-tr">
 
-                <h3 class="text-4xl font-script text-[#006064] mb-8 relative z-10">Pawiwahan</h3>
+                <h3 class="text-4xl font-script text-[#006064] mb-8 relative z-10">Engagement</h3>
                 
                 <div class="flex flex-col md:flex-row justify-center gap-8 mb-8 relative z-10">
                     <div class="flex-1 border-r md:border-r border-[#D4AF37] md:border-b-0 border-b pb-4 md:pb-0">
@@ -302,42 +302,17 @@
                 <h2 class="text-3xl font-bali text-center text-[#006064] mb-8">Galeri Foto</h2>
                 
                 <div class="grid grid-cols-2 md:grid-cols-4 gap-4 p-4 border-2 border-[#D4AF37] rounded-lg bg-white">
-                    <div class="col-span-2 row-span-2 rounded overflow-hidden shadow"><img src="{{ asset('assets/images/image-main.jpg') }}" class="w-full h-full object-cover hover:scale-110 transition duration-700"></div>
-                    <div class="rounded overflow-hidden shadow"><img src="{{ asset('assets/images/image-main.jpg') }}" class="w-full h-full object-cover hover:scale-110 transition duration-700"></div>
-                    <div class="rounded overflow-hidden shadow"><img src="{{ asset('assets/images/image1.jpg') }}" class="w-full h-full object-cover hover:scale-110 transition duration-700"></div>
-                    <div class="col-span-2 rounded overflow-hidden shadow"><img src="{{ asset('assets/images/image1.jpg') }}" class="w-full h-full object-cover hover:scale-110 transition duration-700"></div>
+                    <div class="col-span-2 row-span-2 rounded overflow-hidden shadow"><img src="{{ asset('assets/images/image1.jpg') }}" class="w-full h-full object-cover hover:scale-110 transition duration-700"></div>
+                    <div class="rounded overflow-hidden shadow"><img src="{{ asset('assets/images/image2.jpg') }}" class="w-full h-full object-cover hover:scale-110 transition duration-700"></div>
+                    <div class="rounded overflow-hidden shadow"><img src="{{ asset('assets/images/image3.jpg') }}" class="w-full h-full object-cover hover:scale-110 transition duration-700"></div>
+                    <div class="col-span-2 rounded overflow-hidden shadow"><img src="{{ asset('assets/images/image4.jpg') }}" class="w-full h-full object-cover hover:scale-110 transition duration-700"></div>
                 </div>
             </div>
         </section>
 
-        <div class="bg-pattern-light pt-0 pb-10">
+        <div class="bg-pattern-light pt-0 pb-1">
             <div class="bali-divider bali-divider-thick"></div>
         </div>
-
-        <section class="py-20 px-4 bg-white relative">
-            <div class="absolute inset-0 opacity-20 bg-[url('{{ asset('assets/pattern-light.png') }}')]"></div>
-
-            <div class="max-w-lg mx-auto relative z-10 text-center" data-aos="fade-up">
-                <h2 class="text-3xl font-bali text-[#006064] mb-4">Tanda Kasih</h2>
-                <p class="text-sm text-gray-600 mb-8">Tanpa mengurangi rasa hormat, bagi Anda yang ingin memberikan tanda kasih, dapat melalui:</p>
-                
-                <div class="border-2 border-[#D4AF37] rounded-xl p-8 bg-[#E0F7FA]/80 relative overflow-hidden shadow-lg">
-                    <img src="{{ asset('assets/flower-gold.png') }}" class="absolute -bottom-6 -right-6 w-24 opacity-20 rotate-45">
-
-                    <p class="font-bold text-2xl text-[#006064] mb-2">{{ $invitation->nama_bank ?? 'BANK' }}</p>
-                    <p class="text-3xl font-mono font-bold tracking-widest my-4 text-gray-800 select-all" id="rek-num">
-                        {{ $invitation->no_rekening }}
-                    </p>
-                    <p class="text-sm text-gray-600 mb-6">a.n {{ $invitation->atas_nama_rekening ?? $invitation->wanita_nama }}</p>
-                    
-                    <button onclick="copyToClipboard('{{ $invitation->no_rekening }}')" class="text-xs bg-[#006064] text-white py-3 px-6 rounded-full hover:bg-[#004d50] transition flex items-center justify-center gap-2 mx-auto">
-                        <i class="far fa-copy"></i> Salin No. Rekening
-                    </button>
-                </div>
-            </div>
-        </section>
-
-        <div class="bali-divider"></div>
 
         <section class="py-24 px-4 bg-pattern-light" id="wishes-section">
             <div class="max-w-3xl mx-auto bg-white p-8 rounded-lg shadow-xl border-t-4 border-[#D4AF37]" data-aos="fade-up">
