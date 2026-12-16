@@ -295,6 +295,10 @@
                     </div>
                     <div id="expired-msg" class="hidden mt-4 text-[#D4AF37] font-bold">Acara Telah Selesai</div>
                 </div>
+
+                <p class="mt-8 text-sm md:text-base px-4">
+                    CATATAN: Mohon maaf undangan hanya untuk list tertera mengingat keterbatasan kursi dan tempat.
+                </p>
             </div>
         </section>
 
